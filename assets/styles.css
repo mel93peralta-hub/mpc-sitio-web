@@ -7,7 +7,7 @@
 
 
 :root{
-  --bg:#FAF7F2; --bg2:#F1ECE3; --surface:#FFFFFF; --ink:#111827; --ink2:#4B5563; --line:#E3DDD1;
+  --bg:#FAF7F2; --bg2:#F1ECE3; --surface:#FFFFFF; --ink:#0B3D38; --ink2:#4A625E; --line:#E3DDD1;
   --brand:#0F766E; --brand-ink:#FFFFFF; --brand-soft:#DCEFEC; --lime:#A3E635; --lime-ink:#111827;
   --focus:#0F766E; --shadow:0 1px 2px rgba(17,24,39,.06),0 8px 24px rgba(17,24,39,.06);
   --logo-l:block; --logo-d:none;
