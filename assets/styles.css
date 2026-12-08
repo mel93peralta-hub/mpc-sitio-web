@@ -352,10 +352,17 @@ header.site{background:color-mix(in srgb,var(--bg) 75%,transparent)}
 
 /* Por qué MPC */
 .ig-why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
-.wy{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
-.wy h3{margin-top:18px;font-size:22px}
+.wy{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.wy .wy-k{margin-top:20px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
+.wy h3{margin-top:6px;font-size:22px;line-height:1.2}
+.wy-chips,.wy-list{list-style:none;margin:20px 0 0;padding:18px 0 0;border-top:1px solid var(--line)}
+.wy h3+p{flex:1}
+.wy-chips{display:flex;flex-wrap:wrap;gap:6px}
+.wy-chips li{font-size:12.5px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--brand) 35%,transparent);color:var(--ink)}
+.wy-list{display:grid;gap:10px}
+.wy-list li{display:flex;align-items:flex-start;gap:10px;font-size:14.5px;color:var(--ink)}
+.wy-list .ico{width:18px;height:18px;margin-top:2px;color:var(--brand);stroke-width:2.4}
 .wy p{color:var(--ink2);font-size:15.5px;margin-top:6px}
-.wy .wy-tags{font-size:13px;margin-top:10px}
 .wy-vis{height:96px;display:flex;align-items:center}
 .wy-sec{gap:8px;flex-wrap:wrap}
 .wy-sec span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand)}
