@@ -356,8 +356,6 @@ header.site{background:color-mix(in srgb,var(--bg) 75%,transparent)}
 .wy h3{margin-top:18px;font-size:22px}
 .wy p{color:var(--ink2);font-size:15.5px;margin-top:6px}
 .wy .wy-tags{font-size:13px;margin-top:10px}
-.wy .wy-proj{font-size:13px;margin-top:8px;color:var(--brand)}
-.wy .wy-proj strong{color:var(--ink)}
 .wy-vis{height:96px;display:flex;align-items:center}
 .wy-sec{gap:8px;flex-wrap:wrap}
 .wy-sec span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand)}
