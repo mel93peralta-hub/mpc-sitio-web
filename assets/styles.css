@@ -35,7 +35,7 @@ a{color:inherit}
 header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line)}
 .hbar{display:flex;align-items:center;gap:16px;padding-block:10px;flex-wrap:wrap}
 .brand{display:inline-flex;align-items:center;text-decoration:none}
-.brand img{height:46px;width:auto;max-width:100%}
+.brand img{height:52px;width:auto;max-width:100%}
 .logo-l{display:var(--logo-l)} .logo-d{display:var(--logo-d)}
 nav.main{display:flex;gap:4px;margin-left:auto;align-items:center;flex-wrap:wrap}
 nav.main a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:999px;color:var(--ink2)}
@@ -131,11 +131,11 @@ footer.site{border-top:1px solid var(--line);padding-block:40px;background:var(-
 .seg a:not([aria-current="true"]):hover{color:var(--ink);background:var(--bg2)}
 .skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
 .skip:focus{top:12px}
-.brand img{height:56px;width:auto}
+.brand img{height:64px;width:auto}
 .f-tag{color:var(--ink);font-family:var(--f-display);font-size:24px;line-height:1.2}
 .small-print{font-size:14px;color:var(--ink2);margin-top:14px}
 main{min-height:50vh}
-@media(max-width:560px){.btn.small{padding:8px 12px;font-size:13px}.brand img{height:46px}}
+@media(max-width:560px){.btn.small{padding:8px 12px;font-size:13px}.brand img{height:52px}}
 
 /* ---- v2 del inicio: franja, para quién, proceso, preguntas, resaltado ---- */
 .hl{font-style:normal;background:linear-gradient(transparent 70%,var(--lime) 70%,var(--lime) 88%,transparent 88%);padding:0 .04em}
