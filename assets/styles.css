@@ -143,7 +143,7 @@ main{min-height:50vh}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hl{background:linear-gradient(transparent 70%,rgba(163,230,53,.55) 70%,rgba(163,230,53,.55) 88%,transparent 88%)}}
 .chips-label{margin-top:36px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
 .chips{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.chips li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500}
+.chips li,.card .chips li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500}
 .pgrid{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:p}
 .pgrid li{counter-increment:p;padding-top:16px;border-top:3px solid var(--brand)}
 .pgrid li::before{content:counter(p);display:block;font-family:var(--f-display);font-size:34px;line-height:1;color:var(--brand);margin-bottom:10px}
@@ -443,4 +443,21 @@ header.site{background:color-mix(in srgb,var(--bg) 75%,transparent)}
 /* v11: escalera en Servicios, Motor con más alcance */
 .ld-meta{margin:14px 0 0;font-size:13.5px;font-weight:600;color:var(--brand)}
 .ld-2 .ld-meta{color:var(--ink)}
-.steps li::before,.timeline .yr,.pgrid li::before,.ld-stair{font-weight:800}.f-tag{font-weight:700}
+.steps li::before,.timeline .yr,.pgrid li::before,.ld-stair{font-weight:800}.f-tag{font-weight:700}/* Composición de tarjetas: etiqueta, título, frase y pruebas */
+.kick,.card .kick,.steps .kick,.timeline .kick{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin:0 0 6px}
+.card .kick+h3,.cmp-tx .kick+h3{margin-top:0}
+.card.cmp{display:flex;flex-direction:column}
+.card.cmp>h3+p{flex:1}
+.chk,.chips{list-style:none;margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.card .chk,.card .chips{margin:20px 0 0;padding:16px 0 0}
+.chk{display:grid;gap:10px}
+.chk li,.card .chk li{display:flex;align-items:flex-start;gap:10px;font-size:14.5px;color:var(--ink)}
+.chk .ico{width:18px;height:18px;margin-top:2px;color:var(--brand);stroke-width:2.4}
+.chips,.card .chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips li,.card .chips li{font-size:12.5px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--brand) 35%,transparent);color:var(--ink)}
+.cmp-tx .chips{border-top:0;padding-top:0;margin-top:12px}
+.timeline .cmp-tx h3{font-size:20px;margin-bottom:4px}
+.card .cta-in{margin-top:20px}
+.card.cmp>.tag,.card.cmp>.cta-in{align-self:flex-start}
+.steps .chips li,.timeline .chips li,.steps .chips li:last-child{display:inline-block;grid-template-columns:none;gap:0;padding:6px 10px;border:1px solid color-mix(in srgb,var(--brand) 35%,transparent);border-radius:999px;counter-increment:none;font-size:12.5px;line-height:1;color:var(--ink)}
+.steps .chips li::before{content:none}
