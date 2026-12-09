@@ -15,5 +15,6 @@ Cambios hechos directo en el HTML el 9 dic 2026, que el generador debe incorpora
 - `robots.txt` permite todo y declara el sitemap.
 - `og:url` y `og:image` apuntan a marketingpremiumconnect.com en vez de github.io.
 - Texto de Contacto (ES/EN): reserva solo por WhatsApp, sin prometer calendario.
+- Correo público cambiado a info@marketingpremiumconnect.com (reenvía a mpc.marketingpremium@gmail.com vía Namecheap).
 
 Si el generador aparece, subirlo a este repositorio en `fuente/` para que no se vuelva a perder.
