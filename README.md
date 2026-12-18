@@ -26,5 +26,6 @@ Cambio hecho directo en el HTML el 18 dic 2026:
 
 - Nuevo modelo: proyecto en dos pagos iguales y mantenimiento mensual opcional con reunión semanal (inicio, servicios y proceso, ES/EN). Sin precios.
 - Servicios: taller "Equipo que Conecta" y consultoría, disponibles sin ser cliente de MPC.
+- Google Ads pasa al Motor de Crecimiento. Plazo: Arranque unos 10 días hábiles; Motor según el alcance.
 
 Si el generador aparece, subirlo a este repositorio en `fuente/` para que no se vuelva a perder.
