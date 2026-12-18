@@ -22,4 +22,8 @@ Cambio hecho directo en el HTML el 17 dic 2026:
 - Correo público cambiado a mpc.marketingpremium@gmail.com en todas las páginas (sustituye a info@marketingpremiumconnect.com).
 - Nombre en español cambiado de "Marketing Para Crecer" a "Marketing Para Conectar" (textos, logos logo-es-*.svg e imagen og-es).
 
+Cambio hecho directo en el HTML el 18 dic 2026:
+
+- Nuevo modelo: proyecto en dos pagos iguales y mantenimiento mensual opcional (inicio, servicios y proceso, ES/EN). Sin precios.
+
 Si el generador aparece, subirlo a este repositorio en `fuente/` para que no se vuelva a perder.
