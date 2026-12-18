@@ -24,6 +24,7 @@ Cambio hecho directo en el HTML el 17 dic 2026:
 
 Cambio hecho directo en el HTML el 18 dic 2026:
 
-- Nuevo modelo: proyecto en dos pagos iguales y mantenimiento mensual opcional (inicio, servicios y proceso, ES/EN). Sin precios.
+- Nuevo modelo: proyecto en dos pagos iguales y mantenimiento mensual opcional con reunión semanal (inicio, servicios y proceso, ES/EN). Sin precios.
+- Servicios: taller "Equipo que Conecta" y consultoría, disponibles sin ser cliente de MPC.
 
 Si el generador aparece, subirlo a este repositorio en `fuente/` para que no se vuelva a perder.
