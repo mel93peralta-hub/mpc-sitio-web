@@ -22,4 +22,10 @@ Cambio hecho directo en el HTML el 17 dic 2026:
 - Correo público cambiado a mpc.marketingpremium@gmail.com en todas las páginas (sustituye a info@marketingpremiumconnect.com).
 - Nombre en español cambiado de "Marketing Para Crecer" a "Marketing Para Conectar" (textos, logos logo-es-*.svg e imagen og-es).
 
+Cambio hecho directo en el HTML el 18 dic 2026:
+
+- Nuevo modelo: proyecto en dos pagos iguales y mantenimiento mensual opcional con reunión semanal (inicio, servicios y proceso, ES/EN). Sin precios.
+- Servicios: taller "Equipo que Conecta" y consultoría, disponibles sin ser cliente de MPC.
+- Google Ads pasa al Motor de Crecimiento. Plazo: Arranque unos 10 días hábiles; Motor según el alcance.
+
 Si el generador aparece, subirlo a este repositorio en `fuente/` para que no se vuelva a perder.
