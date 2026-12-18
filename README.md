@@ -1,6 +1,6 @@
 # MPC · Sitio web
 
-Sitio estático bilingüe (ES/EN) de MPC · Marketing Para Crecer / Marketing Premium Connect.
+Sitio estático bilingüe (ES/EN) de MPC · Marketing Para Conectar / Marketing Premium Connect.
 Generado con `fuente/build.js` (guardado fuera del repositorio). No editar los HTML a mano: se regeneran.
 
 Estado: publicado e indexable en https://marketingpremiumconnect.com (desde el 9 dic 2026).
@@ -20,5 +20,6 @@ Cambios hechos directo en el HTML el 9 dic 2026, que el generador debe incorpora
 Cambio hecho directo en el HTML el 17 dic 2026:
 
 - Correo público cambiado a mpc.marketingpremium@gmail.com en todas las páginas (sustituye a info@marketingpremiumconnect.com).
+- Nombre en español cambiado de "Marketing Para Crecer" a "Marketing Para Conectar" (textos, logos logo-es-*.svg e imagen og-es).
 
 Si el generador aparece, subirlo a este repositorio en `fuente/` para que no se vuelva a perder.
