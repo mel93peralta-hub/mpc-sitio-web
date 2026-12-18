@@ -17,4 +17,8 @@ Cambios hechos directo en el HTML el 9 dic 2026, que el generador debe incorpora
 - Texto de Contacto (ES/EN): reserva solo por WhatsApp, sin prometer calendario.
 - Correo público cambiado a info@marketingpremiumconnect.com (reenvía a mpc.marketingpremium@gmail.com vía Namecheap).
 
+Cambio hecho directo en el HTML el 17 dic 2026:
+
+- Correo público cambiado a mpc.marketingpremium@gmail.com en todas las páginas (sustituye a info@marketingpremiumconnect.com).
+
 Si el generador aparece, subirlo a este repositorio en `fuente/` para que no se vuelva a perder.
